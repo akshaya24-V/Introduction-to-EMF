@@ -35,9 +35,10 @@ The generation of EMF is based on energy conversion. Depending on the source, di
 | Magnetic    | Changing magnetic flux → Electrical energy | Induction coil           |
 
 # Faraday’s Law and EMF
-
 A major way EMF is produced is through electromagnetic induction. According to Faraday’s Law:
 E=−NdΦ/dt
+
+
 <img width="750" height="671" alt="image" src="https://github.com/user-attachments/assets/cb33570a-03b8-40cb-848d-5e02edaf2044" />
 
 Where:
